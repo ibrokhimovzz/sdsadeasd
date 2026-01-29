@@ -1,0 +1,280 @@
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+.container{
+max-width: 1200px;
+margin: 0 auto;
+}
+header{
+    padding: 30px 5px;
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+
+}
+.header-left{
+    display: flex;
+    gap: 38px;
+    align-items: center;
+}
+.header-left .btn{
+    width: 141px;
+    height: 45px;
+    background-color: orangered;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    transition: 1.5s;
+}
+.header-left h3:hover{
+    font-size: 20px;
+    color: orangered;
+}
+.header-left h3{
+    font-size: 16px;
+    transition: 1.5s;
+}
+.header-left .btn:hover{
+    background-color: aqua;
+    color: black;
+}
+.header h1{     
+    font-size: 24px;
+}
+
+.hero-box{
+    display: flex;
+    justify-content: center;
+    gap: 146px;
+    align-items: center;
+ }
+.hero-section-text{
+    color:black;
+    width: 543px;
+    height: 413px;
+   
+}
+.hero{
+    margin-bottom: 25px;
+}
+.hero-box img{
+    margin-top: 50px;
+}
+.hero-section-text h2{
+    font-size: 60px;
+}
+.hero-section-text p{
+    font-size: 21px;
+    margin-top:30px;
+
+}
+.hero-btn{
+    width: 200px;
+    height: 60px;
+    color: gray;
+    border: none;
+    margin-top: 55px;
+    margin-left: 20px;
+    background-color: rgb(206, 196, 196);
+    border-radius: 10px;
+    transition: 1.5s;
+}
+.hero-btn:hover{
+    color: white;
+    background-color: #F04037;
+
+}
+.section2{
+    background-color:#5454D4 ;
+    height: 440px;
+    
+}
+
+.blue{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+}
+.text-boxx{
+width: 514px;
+height: 116px;
+top: 46px;
+margin-top: 115px;
+color: white;
+font-family: CircularStd;
+font-weight: 400;
+font-size: 21px;
+line-height: 39px;
+}
+.text-boxx .p2{
+    margin-top: 20px;
+
+}
+.text-boxx i{
+    color: yellow;
+    margin-bottom: 15px;
+}
+.box1{
+    width: 49px;
+    height: 49px;
+    background-color: #5454D4;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 25px;
+    margin:26px 25px ;
+    
+    
+}
+.hero-box img:hover{
+    transform: rotate(360deg);
+}
+.sk3{
+    display: flex;
+    margin-top: 113px;
+    gap: 155px;
+    
+}
+.section3-text{
+    width: 528px;
+    height: 606px;
+    
+}
+.section3-text p{
+    margin-top: 20px;
+   color: #696871;
+font-weight: 400;
+font-size: 21px;
+line-height: 39px;
+letter-spacing: -0.66px;
+width: 323;
+height: 84;
+top: 41px;
+left: 71px;
+
+
+}
+.section3-text h3{  
+    font-size: 31px;
+    font-weight: 700;
+}
+.section3-text h1{
+    font-size: 60px;
+
+}
+.dumaloqlar-uchun{
+    display: flex;
+    margin-top: 43px;
+}
+.dumaloqlar-uchun1{
+    display: flex;
+    margin-top: 25px;
+}
+
+.ck4{
+    display: flex;
+    margin-top: 178px;
+    gap: 110px;
+    align-items: center;
+}
+.img{
+    display: flex;
+    
+}
+.texs{
+    width: 538px;
+    height: 280px;
+}
+.texts h2{
+    font-style: 60px;
+font-weight: 700;
+font-size: 60px;
+line-height: 70px;
+letter-spacing: -1.88px;
+
+}
+.texts p{
+font-weight: 400;
+font-size: 21px;
+line-height: 39px;
+letter-spacing: -0.66px;
+color: #696871;
+margin-top: 34px;
+
+}
+.img-2{
+margin-top: 70px;
+}
+.bos{
+    width: 200px;
+    height: 60px;
+    background-color:  #F04037;
+    border: 1px solid black;
+    color: white;
+    border-radius: 5px;
+    font-size: 18px;
+    margin-top: 40px;
+    transition: 1.5s;
+}
+.bos:hover{
+    border: none;
+    background-color: aqua;
+    color: black;
+
+}
+.getdv{
+    width: 668px;
+    height: 268px;
+    gap: 10px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.getdv h1{
+font-weight: 700;
+font-size: 60px;
+line-height: 70px;
+letter-spacing: -1.88px;
+text-align: center;
+}
+.getdv p{
+font-weight: 400;
+font-size: 21px;
+line-height: 39px;
+letter-spacing: -0.66px;
+text-align: center;
+color: #696871;
+margin-top: 20px;
+}
+.getdv img{
+    margin-top: 34px;
+    margin-left:116px;
+}
+.end-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.getdv .img5{
+    margin-left: 10px;
+}
+footer{
+display: flex;
+align-items: center;
+justify-content: space-around;
+height: 78px;
+}
+.footer-right{
+    display: flex;
+    align-items: center;
+    gap: 41px;
+}
+.footer-left{
+    display: flex;
+    align-items: center;
+    gap: 41px;
+}
